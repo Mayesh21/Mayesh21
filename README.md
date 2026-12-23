@@ -3,10 +3,10 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=7C3AED&center=true&vCenter=true&width=600&lines=Full+Stack+Engineer;Backend+Developer;WordPress+Expert;AI%2FML+Practitioner;Cloud+%26+DevOps;MSc+AI+%40+Galway;Probably+gaming+rn+%F0%9F%8E%AE" alt="Full Stack Engineer, Backend Developer, WordPress Expert, AI/ML Practitioner, Cloud & DevOps, MSc AI @ Galway, Probably gaming rn" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=7C3AED&center=true&vCenter=true&width=600&lines=Full+Stack+Engineer;Backend+Developer;WordPress+Expert;AI%2FML+Practitioner;Cloud+%26+DevOps;Probably+gaming+rn+%F0%9F%8E%AE" alt="Full Stack Engineer, Backend Developer, WordPress Expert, AI/ML Practitioner, Cloud & DevOps, Probably gaming rn" />
 </p>
 
-Full-stack software engineer specializing in WordPress platforms and AI-driven systems. I built [KnowVault](https://github.com/Mayesh-wisdm/AI-Chatbot-Extension), a RAG-based AI chatbot plugin with multi-LLM support and a LearnDash-aware extension that scopes answers to a learner's actual course access. Currently trading production code for lecture halls — heading to the **University of Galway** for an MSc in AI (Sep 2026).
+Full-stack software engineer specializing in WordPress platforms and AI-driven systems. I built [KnowVault](https://github.com/Mayesh-wisdm/AI-Chatbot-Extension), a RAG-based AI chatbot plugin with multi-LLM support and a LearnDash-aware extension that scopes answers to a learner's actual course access.
 
 <p align="center">
   <a href="https://www.linkedin.com/in/mayesh-dani-9a37bb206/"><img src="https://img.shields.io/badge/-LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
